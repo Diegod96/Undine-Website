@@ -1,0 +1,124 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Hero from '~/components/Hero.astro';
+import Callout from '~/components/Callout.astro';
+
+const heroSlides = [
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/Row-Slider_sm-1536x440.jpg',
+    alt: 'Boathouse Row on the Schuylkill River',
+    caption: 'Boathouse Row',
+  },
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/Aerial-View-1_sm-1536x440.jpg',
+    alt: 'Aerial view of the boathouse and river',
+    caption: 'Boathouse aerial view',
+  },
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/flag_sm-1536x440.jpg',
+    alt: 'Undine club flag',
+    caption: 'Undine flag',
+  },
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/Saturday-morning-1-1-1-1920x550_sm-1536x440.jpg',
+    alt: 'Rowers on the water during Saturday morning practice',
+    caption: 'Saturday morning practice',
+  },
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/Canley.png',
+    alt: 'Racing at Canadian Henley',
+    caption: 'Canadian Henley Regatta',
+  },
+  {
+    src: 'https://undine.com/wp-content/uploads/2019/03/Race-Day.png',
+    alt: 'Race day on the Schuylkill',
+    caption: 'Race day',
+  },
+];
+---
+
+<BaseLayout
+  title="Undine Barge Club – Rowing club, founded in 1856"
+  description="Historic rowing club on Philadelphia’s Boathouse Row — community, racing, safety on the Schuylkill River."
+>
+  <Hero
+    slides={heroSlides}
+    eyebrow="Schuylkill River · Boathouse Row"
+    title="Undine Barge Club"
+    subtitle="A Philadelphia rowing institution since 1856 — welcoming athletes, preserving river traditions, and racing with pride."
+  >
+    <p style="margin-top: 1rem">
+      <a class="btn" href="/membership/becoming-a-member">Become a member</a>
+      <a class="btn btn-secondary" href="/racing">High Performance</a>
+    </p>
+  </Hero>
+
+  <div class="container home-grid home-grid--2">
+    <Callout variant="river" title="Schuylkill River conditions">
+      <p>
+        Rowing is prohibited when flow on the
+        <a
+          href="https://waterdata.usgs.gov/monitoring-location/01474500/"
+          target="_blank"
+          rel="noopener noreferrer">USGS Schuylkill River gauge</a>
+        exceeds <strong>18,000 cubic feet per second</strong>.
+      </p>
+      <p style="margin-bottom:0">
+        Visit our
+        <a href="/safety/videos">safety videos</a>
+        and
+        <a href="/safety/rules-of-the-river">rules of the river</a>
+        for more.
+      </p>
+      <figure style="margin:1rem 0 0">
+        <img
+          src="https://waterdata.usgs.gov/nwisweb/graph?agency_cd=USGS&site_no=01474500&parm_cd=00060&period=7"
+          alt="Seven-day flow chart for USGS station 01474500 Schuylkill River at Philadelphia"
+          width="576"
+          height="400"
+          loading="lazy"
+        />
+        <figcaption style="font-size:0.85rem;color:var(--color-text-muted)">
+          USGS provisional data — confirm conditions on the USGS site before rowing.
+        </figcaption>
+      </figure>
+    </Callout>
+
+    <section class="card" aria-labelledby="dei-heading">
+      <h2 id="dei-heading">Diversity, equity, and inclusion</h2>
+      <p>
+        Undine Barge Club is committed to expanding diversity, equity, and inclusion
+        in our rowing club and our sport. We stand against racism, hate, bigotry,
+        and intolerance, and we pledge to act accordingly. We strive to make Undine
+        a safe, welcoming, and accessible space for those who enjoy the sport of
+        rowing, particularly those historically under-represented in their access
+        to rowing.
+      </p>
+      <p style="margin-bottom:0">
+        <a href="/about/dei">DEI resources</a>
+      </p>
+    </section>
+  </div>
+
+  <section class="container home-video" style="margin-top:2rem">
+    <h2>Club video</h2>
+    <div
+      class="card"
+      style="position:relative;padding:0;overflow:hidden;aspect-ratio:16/9;max-width:50rem"
+    >
+      <iframe
+        title="Undine Barge Club — YouTube video"
+        src="https://www.youtube-nocookie.com/embed/Slv0JlZRgds"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy"
+        style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+    </div>
+    <p style="margin-top:0.75rem;font-size:0.9rem">
+      <a
+        href="https://www.youtube.com/watch?v=Slv0JlZRgds"
+        target="_blank"
+        rel="noopener noreferrer">Open on YouTube</a>
+    </p>
+  </section>
+</BaseLayout>

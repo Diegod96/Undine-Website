@@ -1,0 +1,118 @@
+---
+interface Slide {
+  src: string;
+  alt: string;
+  caption?: string;
+  href?: string;
+}
+
+interface Props {
+  slides: Slide[];
+  eyebrow?: string;
+  title: string;
+  subtitle?: string;
+}
+
+const { slides, eyebrow, title, subtitle } = Astro.props;
+---
+
+<section class="hero" aria-label="Featured images">
+  {slides.length > 0 && (
+    <div class="hero__carousel" role="region" aria-roledescription="carousel">
+      <div class="hero__track">
+        {slides.map((slide, i) => (
+          <figure class="hero__slide">
+            <img
+              src={slide.src}
+              alt={slide.alt}
+              width="1536"
+              height="440"
+              loading={i === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+            {(slide.caption || slide.href) && (
+              <figcaption class="hero__caption">
+                {slide.href ? (
+                  <a href={slide.href}>{slide.caption ?? 'Read more'}</a>
+                ) : (
+                  slide.caption
+                )}
+              </figcaption>
+            )}
+          </figure>
+        ))}
+      </div>
+    </div>
+  )}
+  <div class="hero__text container">
+    {eyebrow && <p class="hero__eyebrow">{eyebrow}</p>}
+    <h1 class="hero__title">{title}</h1>
+    {subtitle && <p class="hero__subtitle">{subtitle}</p>}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .hero {
+    margin-bottom: var(--space-2xl);
+  }
+  .hero__carousel {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    display: flex;
+    gap: 0;
+    border-bottom: 3px solid var(--color-accent);
+  }
+  .hero__track {
+    display: flex;
+    min-width: 100%;
+  }
+  .hero__slide {
+    margin: 0;
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    position: relative;
+  }
+  .hero__slide img {
+    width: 100%;
+    max-height: min(55vh, 440px);
+    object-fit: cover;
+  }
+  .hero__caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: var(--space-md);
+    background: linear-gradient(transparent, rgb(0 0 0 / 0.65));
+    color: #fff;
+    font-size: 0.9rem;
+  }
+  .hero__caption a {
+    color: #fff;
+    font-weight: 600;
+  }
+  .hero__text {
+    padding-block: var(--space-xl);
+  }
+  .hero__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-river);
+    margin: 0 0 var(--space-sm);
+  }
+  .hero__title {
+    margin-bottom: var(--space-sm);
+    color: var(--color-accent);
+  }
+  .hero__subtitle {
+    font-size: 1.15rem;
+    color: var(--color-text-muted);
+    max-width: 42rem;
+    margin: 0;
+  }
+</style>

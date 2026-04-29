@@ -1,0 +1,57 @@
+---
+import { club, footerLinks, socialLinks } from '~/data/navigation';
+---
+
+<footer class="site-footer" id="contact">
+  <div class="container site-footer__grid">
+    <div>
+      <h2 class="site-footer__title">Contact us</h2>
+      <div class="site-footer__meta">
+        <p style="margin:0 0 0.5rem">{club.name}</p>
+        {
+          club.address.map((line) => (
+            <p style="margin:0 0 0.25rem">{line}</p>
+          ))
+        }
+        <p style="margin:0.75rem 0 0">
+          <a href={`tel:${club.phone.replace(/\D/g, '')}`}>{club.phone}</a>
+        </p>
+        <p style="margin:0.75rem 0 0">
+          For email contacts, use the addresses published on the
+          <a href="https://undine.com/">previous WordPress site contact page</a>
+          until a dedicated contact page is added here.
+        </p>
+      </div>
+      <div class="site-footer__social">
+        {
+          socialLinks.map((s) => (
+            <a href={s.href} target="_blank" rel="noopener noreferrer">
+              {s.label}
+            </a>
+          ))
+        }
+      </div>
+    </div>
+    {
+      footerLinks.map((block) => (
+        <div>
+          <h3 class="site-footer__heading">{block.heading}</h3>
+          <ul class="site-footer__list">
+            {block.items.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  {...(item.external
+                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                    : {})}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</footer>

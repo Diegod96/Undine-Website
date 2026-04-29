@@ -1,0 +1,90 @@
+---
+import { club, mainNav } from '~/data/navigation';
+---
+
+<header class="site-header" data-site-header>
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="/">
+      <span class="site-header__name">{club.name}</span>
+      <span class="site-header__tagline">{club.tagline}</span>
+    </a>
+    <button
+      type="button"
+      class="site-header__menu-btn"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      data-menu-toggle
+    >
+      <span class="visually-hidden">Toggle menu</span>
+      <span class="site-header__menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        {
+          mainNav.map((item) => (
+            <li
+              class:list={[
+                'site-nav__item',
+                item.children?.length && 'site-nav__item--has-children',
+              ]}
+            >
+              <a
+                href={item.href}
+                {...(item.external
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {})}
+              >
+                {item.label}
+              </a>
+              {item.children?.length ? (
+                <ul class="site-nav__sub">
+                  {item.children.map((child) => (
+                    <li>
+                      <a
+                        href={child.href}
+                        {...(child.external
+                          ? { target: '_blank', rel: 'noopener noreferrer' }
+                          : {})}
+                      >
+                        {child.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const header = document.querySelector('[data-site-header]');
+  const toggle = document.querySelector('[data-menu-toggle]');
+  const nav = document.getElementById('site-nav');
+
+  if (header && toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const open = header.classList.toggle('site-header--open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (window.matchMedia('(max-width: 959px)').matches) {
+          header.classList.remove('site-header--open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        header.classList.remove('site-header--open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+</script>

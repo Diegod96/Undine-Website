@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://undine.com/sitemap-index.xml

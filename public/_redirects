@@ -1,0 +1,39 @@
+# Legacy WordPress → static routes (301)
+# https://docs.netlify.com/manage/routing/redirects/
+
+/about-2/general-info-about-the-club    /about/general    301
+/about-2/history    /about/history    301
+/about-2/officers    /about/officers    301
+/about-2/the-boat-house    /about/boathouse    301
+/about-2/ringstetten    /about/castle-ringstetten    301
+/about-2/the-legend    /about/legend    301
+/about-2/hammil-mug    /about/hamil-mug    301
+/about-2/dei    /about/dei    301
+/about-2/parking-information    /about/parking    301
+
+/club-activities    /about/calendar    301
+
+/safety-protects-people-and-equipment    /safety/videos    301
+
+/membership/rules-of-the-river    /safety/rules-of-the-river    301
+/membership/safety-handbook    /safety/handbook    301
+
+/membership/becoming-a-member    /membership/becoming-a-member    301
+/boathouse-rules    /membership/boathouse-rules    301
+/membership/policies    /membership/boat-storage-policy    301
+/membership/member-use-of-castle-ringstetten    /membership/castle-ringstetten-use    301
+/membership/by-laws    /membership/by-laws    301
+/membership/club-equipment    /membership/club-equipment    301
+/club-boat-use-certification-framework    /membership/club-boat-certification    301
+/membership/club-etiquette    /membership/member-responsibilities    301
+/membership/contactrsvp    /membership/rsvp-dinners    301
+/membership/team-rowing-opportunities    /membership/team-rowing    301
+/regatta-boat-request-process    /membership/regatta-boat-request    301
+/membership/liability-waiver    /membership/waiver    301
+
+/racing/u23-summer-program    /racing/u23    301
+/racing/coaches-bios    /racing/coaches    301
+/racing/masters    /racing/masters    301
+
+/photos/art    /photos/art    301
+/store    /store    301

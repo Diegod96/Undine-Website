@@ -1,0 +1,27 @@
+---
+interface Props {
+  legacyUrl: string;
+}
+const { legacyUrl } = Astro.props;
+---
+
+<div class="legacy-notice card" role="note" aria-label="Previous site link">
+  <p class="legacy-notice__text">
+    This page moved from the previous site. If something looks wrong, compare the
+    <a href={legacyUrl}>archived WordPress page</a>.
+  </p>
+</div>
+
+<style>
+  .legacy-notice {
+    margin-bottom: var(--space-lg);
+    padding: var(--space-md);
+    background: color-mix(in srgb, var(--color-river) 8%, var(--color-surface));
+    border-color: var(--color-river);
+  }
+  .legacy-notice__text {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+</style>

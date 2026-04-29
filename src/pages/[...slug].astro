@@ -1,0 +1,30 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import LegacyLinkNotice from '~/components/LegacyLinkNotice.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, description, legacyUrl } = entry.data;
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="container">
+    <header class="page-hero-simple">
+      <h1>{title}</h1>
+      {description && <p class="lede">{description}</p>}
+    </header>
+    {legacyUrl && <LegacyLinkNotice legacyUrl={legacyUrl} />}
+    <article class="prose">
+      <Content />
+    </article>
+  </div>
+</BaseLayout>
