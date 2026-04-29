@@ -1,7 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import LegacyLinkNotice from '~/components/LegacyLinkNotice.astro';
 
 export async function getStaticPaths() {
   const pages = await getCollection('pages');
@@ -13,7 +12,7 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, description, legacyUrl } = entry.data;
+const { title, description } = entry.data;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -22,7 +21,6 @@ const { title, description, legacyUrl } = entry.data;
       <h1>{title}</h1>
       {description && <p class="lede">{description}</p>}
     </header>
-    {legacyUrl && <LegacyLinkNotice legacyUrl={legacyUrl} />}
     <article class="prose">
       <Content />
     </article>

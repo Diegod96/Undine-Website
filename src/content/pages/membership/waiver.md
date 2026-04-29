@@ -1,8 +1,8 @@
 ---
-title: "Waiver of liability"
-section: "membership"
-legacyUrl: "https://undine.com/membership/liability-waiver/"
+title: Waiver of Liability
+section: membership
+legacyUrl: 'https://undine.com/membership/liability-waiver/'
 order: 12
+description: 'The liability waiver is available for download as a pdf: Undine Waiver .'
 ---
-
-Liability waivers are legal documents. Host the **current** waiver PDF on this site or link to your signing provider after counsel review. Do not paste outdated waiver text without verification.
+The liability waiver is available for download as a pdf:  [Undine Waiver](/legacy-media/uploads/2010/07/Undine-Waiver-2010.pdf) .

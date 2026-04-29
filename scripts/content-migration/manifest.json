@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-04-29T17:49:35.598Z",
+  "wpPageCount": 51,
+  "migrated": [
+    {
+      "file": "about/boathouse.md",
+      "wpId": 1801,
+      "slug": "the-boat-house",
+      "source": "https://undine.com/about-2/the-boat-house/"
+    },
+    {
+      "file": "about/calendar.md",
+      "wpId": 42,
+      "slug": "club-activities",
+      "source": "https://undine.com/club-activities/"
+    },
+    {
+      "file": "about/castle-ringstetten.md",
+      "wpId": 57,
+      "slug": "ringstetten",
+      "source": "https://undine.com/about-2/ringstetten/"
+    },
+    {
+      "file": "about/dei.md",
+      "wpId": 3609,
+      "slug": "dei",
+      "source": "https://undine.com/about-2/dei/"
+    },
+    {
+      "file": "about/general.md",
+      "wpId": 49,
+      "slug": "general-info-about-the-club",
+      "source": "https://undine.com/about-2/general-info-about-the-club/"
+    },
+    {
+      "file": "about/hamil-mug.md",
+      "wpId": 52,
+      "slug": "hammil-mug",
+      "source": "https://undine.com/about-2/hammil-mug/"
+    },
+    {
+      "file": "about/history.md",
+      "wpId": 1896,
+      "slug": "history",
+      "source": "https://undine.com/about-2/history/"
+    },
+    {
+      "file": "about/legend.md",
+      "wpId": 222,
+      "slug": "the-legend",
+      "source": "https://undine.com/about-2/the-legend/"
+    },
+    {
+      "file": "about/officers.md",
+      "wpId": 61,
+      "slug": "officers",
+      "source": "https://undine.com/about-2/officers/"
+    },
+    {
+      "file": "about/parking.md",
+      "wpId": 80,
+      "slug": "parking-information",
+      "source": "https://undine.com/about-2/parking-information/"
+    },
+    {
+      "file": "membership/becoming-a-member.md",
+      "wpId": 63,
+      "slug": "becoming-a-member",
+      "source": "https://undine.com/membership/becoming-a-member/"
+    },
+    {
+      "file": "membership/boat-storage-policy.md",
+      "wpId": 9,
+      "slug": "policies",
+      "source": "https://undine.com/membership/policies/"
+    },
+    {
+      "file": "membership/boathouse-rules.md",
+      "wpId": 7575,
+      "slug": "boathouse-rules",
+      "source": "https://undine.com/boathouse-rules/"
+    },
+    {
+      "file": "membership/by-laws.md",
+      "wpId": 369,
+      "slug": "by-laws",
+      "source": "https://undine.com/membership/by-laws/"
+    },
+    {
+      "file": "membership/castle-ringstetten-use.md",
+      "wpId": 594,
+      "slug": "member-use-of-castle-ringstetten",
+      "source": "https://undine.com/membership/member-use-of-castle-ringstetten/"
+    },
+    {
+      "file": "membership/club-boat-certification.md",
+      "wpId": 7588,
+      "slug": "club-boat-use-certification-framework",
+      "source": "https://undine.com/club-boat-use-certification-framework/"
+    },
+    {
+      "file": "membership/club-equipment.md",
+      "wpId": 116,
+      "slug": "club-equipment",
+      "source": "https://undine.com/membership/club-equipment/"
+    },
+    {
+      "file": "membership/member-responsibilities.md",
+      "wpId": 91,
+      "slug": "club-etiquette",
+      "source": "https://undine.com/membership/club-etiquette/"
+    },
+    {
+      "file": "membership/regatta-boat-request.md",
+      "wpId": 7584,
+      "slug": "regatta-boat-request-process",
+      "source": "https://undine.com/regatta-boat-request-process/"
+    },
+    {
+      "file": "membership/rsvp-dinners.md",
+      "wpId": 16,
+      "slug": "contactrsvp",
+      "source": "https://undine.com/membership/contactrsvp/"
+    },
+    {
+      "file": "membership/team-rowing.md",
+      "wpId": 313,
+      "slug": "team-rowing-opportunities",
+      "source": "https://undine.com/membership/team-rowing-opportunities/"
+    },
+    {
+      "file": "membership/waiver.md",
+      "wpId": 556,
+      "slug": "liability-waiver",
+      "source": "https://undine.com/membership/liability-waiver/"
+    },
+    {
+      "file": "photos/art.md",
+      "wpId": 708,
+      "slug": "art",
+      "source": "https://undine.com/photos/art/"
+    },
+    {
+      "file": "racing/coaches.md",
+      "wpId": 149,
+      "slug": "coaches-bios",
+      "source": "https://undine.com/racing/coaches-bios/"
+    },
+    {
+      "file": "racing/high-performance-team.md",
+      "wpId": 2,
+      "slug": "about",
+      "source": "https://undine.com/"
+    },
+    {
+      "file": "racing/masters.md",
+      "wpId": 207,
+      "slug": "masters",
+      "source": "https://undine.com/racing/masters/"
+    },
+    {
+      "file": "racing/u23.md",
+      "wpId": 1917,
+      "slug": "u23-summer-program",
+      "source": "https://undine.com/racing/u23-summer-program/"
+    },
+    {
+      "file": "racing.md",
+      "wpId": 193,
+      "slug": "racing",
+      "source": "https://undine.com/racing/"
+    },
+    {
+      "file": "safety/handbook.md",
+      "wpId": 1695,
+      "slug": "safety-handbook",
+      "source": "https://undine.com/membership/safety-handbook/"
+    },
+    {
+      "file": "safety/rules-of-the-river.md",
+      "wpId": 652,
+      "slug": "rules-of-the-river",
+      "source": "https://undine.com/membership/rules-of-the-river/"
+    },
+    {
+      "file": "safety/videos.md",
+      "wpId": 2672,
+      "slug": "safety-protects-people-and-equipment",
+      "source": "https://undine.com/safety-protects-people-and-equipment/"
+    },
+    {
+      "file": "store.md",
+      "wpId": 2118,
+      "slug": "store",
+      "source": "https://undine.com/store/"
+    },
+    {
+      "file": "contact.md",
+      "wpId": 217,
+      "slug": "contact",
+      "source": "https://undine.com/contact/"
+    }
+  ],
+  "skipped": [],
+  "homepageHero": "rewrote wp upload URLs in index.astro"
+}

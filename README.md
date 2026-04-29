@@ -62,3 +62,5 @@ npm run preview
 Smoke-test checklist (including Browser / Browserbase MCP): **[docs/QA-SMOKE.md](./docs/QA-SMOKE.md)**.
 
 Launch readiness: **[docs/LAUNCH-CHECKLIST.md](./docs/LAUNCH-CHECKLIST.md)**.
+
+WordPress → static content notes: **[docs/CONTENT-MIGRATION.md](./docs/CONTENT-MIGRATION.md)**.

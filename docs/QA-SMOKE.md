@@ -4,6 +4,17 @@ Use this checklist on **Netlify deploy previews** or `npm run preview` after `np
 
 In Cursor, the **Browse** plugin (Browser MCP / Browserbase when configured) exposes tools such as `browser_navigate`, `browser_snapshot`, and `browser_screenshot`. Typical flow: start preview (`npm run preview`), open `http://localhost:4321`, snapshot the home page and one interior route, then repeat on a deploy preview URL after push.
 
+If the Browse CLI errors when opening local URLs, use a normal browser tab against the preview URL shown in the terminal (ports may shift, e.g. `4322`) or rely on Netlify previews.
+
+## Post-migration spot checks
+
+After a content import ([`docs/CONTENT-MIGRATION.md`](./CONTENT-MIGRATION.md)):
+
+- [ ] Homepage hero images load (including `/legacy-media/` paths if rehosted).
+- [ ] `/contact` matches expected contact copy.
+- [ ] `/membership/boathouse-rules` (sample policy page) has no broken images.
+- [ ] `/racing/high-performance-team` shows roster content; `/membership/roster` redirects on Netlify.
+
 ## Core
 
 - [ ] `/` — hero, river callout, DEI block, contact/footer
@@ -16,6 +27,7 @@ In Cursor, the **Browse** plugin (Browser MCP / Browserbase when configured) exp
 - [ ] `/safety/videos`
 - [ ] `/membership/becoming-a-member`
 - [ ] `/racing`
+- [ ] `/contact`
 - [ ] `/store` or equivalent
 
 ## Redirects

@@ -10,6 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "migrate:content": "node scripts/content-migration/run-migration.mjs",
+    "migrate:fix-http-uploads": "node scripts/content-migration/fix-http-uploads.mjs",
     "astro": "astro"
   },
   "dependencies": {
@@ -18,6 +20,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
+    "cheerio": "^1.2.0",
+    "gray-matter": "^4.0.3",
+    "turndown": "^7.2.4",
     "typescript": "^5.9.3"
   }
 }
